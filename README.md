@@ -49,9 +49,9 @@ DEBUG=True
 
 
 ```bash
-# 1. Clone the repository 
-git clone https://github.com/<your-user>/<your-repo>.git
-cd <your-repo>
+# 1. Clone the repository
+git clone https://github.com/Joa98Dev/microblog.git
+cd microblog
 
 # 2. Create and active a virtual environment
 python -m venv venv
