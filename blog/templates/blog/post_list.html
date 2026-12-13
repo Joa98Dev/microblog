@@ -1,0 +1,24 @@
+<!-- blog/templates/blog/post_list.html -->
+{% extends "blog/base.html" %}
+
+{% block title %}All Posts{% endblock %}
+
+{% block content %}
+    <h1 class="mb-4">Blog Posts</h1>
+    {% for post in posts %}
+        <div class="card mb-3">
+            <div class="card-body">
+                <h2 class="card-title h4">
+                    <a href="{% url 'post_detail' post.id %}" class="text-decoration-none">
+                        {{ post.title }}
+                    </a>
+                </h2>
+                <p class="card-text text-muted small">
+                    Published on {{ post.created_at|date:"F j, Y" }}
+                </p>
+            </div>
+        </div>
+    {% empty %}
+        <p>No published posts yet.</p>
+    {% endfor %}
+{% endblock %}
